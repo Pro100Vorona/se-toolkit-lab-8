@@ -55,7 +55,7 @@ Required (4 tasks)
  1     Set Up the Agent — install nanobot, configure Qwen API, add MCP tools
  2     Deploy and Connect a Web Client — Dockerize nanobot + Flutter chat UI
  3     Give the Agent New Eyes — write log/trace MCP tools for observability
- 4     Diagnose a Failure — investigate, schedule health checks, fix a bug
+ 4     Diagnose a Failure — investigate, schedule health checks, fix a bug.
 
 
 Optional (1 task)
