@@ -251,6 +251,7 @@ nanobot-1  | 2026-03-27 14:22:39.188 | INFO     | nanobot.agent.loop:run:260 - A
 
 <!-- Screenshot of a conversation with the agent in the Flutter web app -->
 
+<img width="944" height="1063" alt="image" src="https://github.com/user-attachments/assets/b8aea840-b985-4fa5-b9f0-4b9d91a9578e" />
 
 
 ## Task 3A — Structured logging
