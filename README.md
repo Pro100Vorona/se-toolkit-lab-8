@@ -43,7 +43,7 @@ In Lab 7 you built one client around your own LLM loop. Here, the agent becomes 
     [Postgres]
 ```
 
-### What you start with
+### What you start with something
 
 - **LMS app**: the React dashboard, FastAPI backend, and PostgreSQL database.
 - **Platform services**: Caddy reverse-proxies all traffic, and the Qwen Code API gives your agent access to the LLM.
